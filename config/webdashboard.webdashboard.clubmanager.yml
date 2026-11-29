@@ -1,0 +1,84 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - display_builder.profile.default
+  module:
+    - ui_patterns
+id: clubmanager
+admin_label: 'Club manager'
+category: 'Club Space'
+frontend: false
+weight: -10
+profile: default
+sources:
+  -
+    node_id: clubmanager_layout
+    source_id: component
+    source:
+      component:
+        component_id: 'webdashboard:dashboard_two_one'
+        props:
+          reverse:
+            source_id: checkbox
+            source:
+              value: false
+        slots:
+          one:
+            sources:
+              -
+                node_id: clubmanager_welcome
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:welcome'
+                  'webdashboard_item:welcome':
+                    label: ''
+                    label_display: '0'
+          two:
+            sources:
+              -
+                node_id: clubmanager_add
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:add_content_menu'
+                  'webdashboard_item:add_content_menu':
+                    label: Add
+                    label_display: visible
+              -
+                node_id: clubmanager_clubteams_embed_1
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:view_embed'
+                  'webdashboard_item:view_embed':
+                    label: Teams
+                    label_display: visible
+                    view: 'clubteams:embed_1'
+          three:
+            sources:
+              -
+                node_id: clubmanager_clubfixtures_embed_1
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:view_embed'
+                  'webdashboard_item:view_embed':
+                    label: 'Coming fixtures'
+                    label_display: visible
+                    view: 'clubfixtures:embed_1'
+              -
+                node_id: clubmanager_clubtraining_embed_1
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:view_embed'
+                  'webdashboard_item:view_embed':
+                    label: Training
+                    label_display: visible
+                    view: 'clubtraining:embed_1'
+              -
+                node_id: clubmanager_clubnotices_embed_1
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:view_embed'
+                  'webdashboard_item:view_embed':
+                    label: Notices
+                    label_display: visible
+                    view: 'clubnotices:embed_1'

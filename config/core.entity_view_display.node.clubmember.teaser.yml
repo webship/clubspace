@@ -1,0 +1,46 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.clubmember.field_about
+    - field.field.node.clubmember.field_account
+    - field.field.node.clubmember.field_birthdate
+    - field.field.node.clubmember.field_guardians
+    - field.field.node.clubmember.field_memberkind
+    - field.field.node.clubmember.field_teams
+    - node.type.clubmember
+  module:
+    - options
+    - user
+id: node.clubmember.teaser
+targetEntityType: node
+bundle: clubmember
+mode: teaser
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  field_memberkind:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_teams:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_about: true
+  field_account: true
+  field_birthdate: true
+  field_guardians: true
+  links: true

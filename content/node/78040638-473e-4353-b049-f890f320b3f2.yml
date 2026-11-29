@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 78040638-473e-4353-b049-f890f320b3f2
+  bundle: clubfixture
+  default_langcode: en
+  depends:
+    9b67df90-9b2f-49f2-8dcd-03eb3e2c141b: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Oakfield Juniors v Tigers'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /oakfield-juniors-v-tigers-0
+      langcode: en
+  body:
+    -
+      value: '<p>Two goals down at half time, level by the end. Great heart from everyone.</p>'
+      format: content_format
+      summary: ''
+  field_homeaway:
+    -
+      value: away
+  field_opponent:
+    -
+      value: 'Oakfield Juniors'
+  field_outcome:
+    -
+      value: drawn
+  field_place:
+    -
+      value: 'Oakfield Recreation Ground'
+  field_result:
+    -
+      value: 2-2
+  field_team:
+    -
+      entity: 9b67df90-9b2f-49f2-8dcd-03eb3e2c141b
+  field_when:
+    -
+      value: '2026-11-15T14:00:00'

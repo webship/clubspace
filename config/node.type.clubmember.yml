@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: Member
+type: clubmember
+description: 'A person of the club: a player, a coach, a parent or a volunteer. Members are private: the Club coach knows each of them.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

@@ -1,0 +1,39 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e484a284-543d-421c-8e1d-b5972bdf989c
+  bundle: clubmember
+  default_langcode: en
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Hannah Carter'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /hannah-carter-0
+      langcode: en
+  field_about:
+    -
+      value: "<p>Leo's mother. Helps with the match day snacks.</p>"
+      format: content_format
+  field_memberkind:
+    -
+      value: parent

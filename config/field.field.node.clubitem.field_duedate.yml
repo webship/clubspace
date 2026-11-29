@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_duedate
+    - node.type.clubitem
+  module:
+    - datetime
+id: node.clubitem.field_duedate
+field_name: field_duedate
+entity_type: node
+bundle: clubitem
+label: 'Pay or order by'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

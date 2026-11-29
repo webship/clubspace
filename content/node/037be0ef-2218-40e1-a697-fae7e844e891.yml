@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 037be0ef-2218-40e1-a697-fae7e844e891
+  bundle: clubfixture
+  default_langcode: en
+  depends:
+    f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Lions v Meadow Park'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /lions-v-meadow-park-0
+      langcode: en
+  body:
+    -
+      value: '<p>A strong second half: two goals from quick passing down the left.</p>'
+      format: content_format
+      summary: ''
+  field_homeaway:
+    -
+      value: home
+  field_opponent:
+    -
+      value: 'Meadow Park'
+  field_outcome:
+    -
+      value: won
+  field_place:
+    -
+      value: 'Main pitch'
+  field_result:
+    -
+      value: 3-1
+  field_team:
+    -
+      entity: f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac
+  field_when:
+    -
+      value: '2026-11-14T10:00:00'

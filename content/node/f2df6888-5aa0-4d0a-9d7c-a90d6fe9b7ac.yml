@@ -1,0 +1,48 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac
+  bundle: clubteam
+  default_langcode: en
+  depends:
+    7b625b5f-8d43-4f0d-980b-10ddf3c0ec96: node
+    f8e9bb1a-b28b-4c43-b494-4e6756257a16: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Under 11 Lions'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /under-11-lions-0
+      langcode: en
+  field_about:
+    -
+      value: '<p>Trains on Tuesdays at 17:00 on the main pitch. This season: passing, first touch and playing as a team.</p>'
+      format: content_format
+  field_agegroup:
+    -
+      value: u11
+  field_coaches:
+    -
+      entity: 7b625b5f-8d43-4f0d-980b-10ddf3c0ec96
+  field_sport:
+    -
+      entity: f8e9bb1a-b28b-4c43-b494-4e6756257a16

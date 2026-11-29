@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1b8b5dc8-fea9-4226-9c6a-a9482cfa6350
+  bundle: clubmember
+  default_langcode: en
+  depends:
+    9b67df90-9b2f-49f2-8dcd-03eb3e2c141b: node
+    21cee627-95bf-4bd5-bb47-690d40a8e317: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Nina Petrova'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /nina-petrova-0
+      langcode: en
+  field_about:
+    -
+      value: '<p>Coaches the Under 13 Tigers and runs the Chess Circle on Thursdays.</p>'
+      format: content_format
+  field_memberkind:
+    -
+      value: coach
+  field_teams:
+    -
+      entity: 9b67df90-9b2f-49f2-8dcd-03eb3e2c141b
+    -
+      entity: 21cee627-95bf-4bd5-bb47-690d40a8e317

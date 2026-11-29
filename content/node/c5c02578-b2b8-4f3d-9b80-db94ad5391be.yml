@@ -1,0 +1,48 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c5c02578-b2b8-4f3d-9b80-db94ad5391be
+  bundle: clubtraining
+  default_langcode: en
+  depends:
+    21cee627-95bf-4bd5-bb47-690d40a8e317: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Chess Circle: openings for beginners'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /chess-circle-openings-beginners-0
+      langcode: en
+  body:
+    -
+      value: '<p>Boards and clocks are in the club room. Bring a friend.</p>'
+      format: content_format
+      summary: ''
+  field_place:
+    -
+      value: 'Club room'
+  field_team:
+    -
+      entity: 21cee627-95bf-4bd5-bb47-690d40a8e317
+  field_when:
+    -
+      value: '2027-01-14T18:00:00'

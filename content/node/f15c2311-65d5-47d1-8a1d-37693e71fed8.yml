@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f15c2311-65d5-47d1-8a1d-37693e71fed8
+  bundle: clubfixture
+  default_langcode: en
+  depends:
+    f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Hillcrest United v Lions'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /hillcrest-united-v-lions-0
+      langcode: en
+  body:
+    -
+      value: '<p>Meet at the club at 9:45 to share cars. White away kit.</p>'
+      format: content_format
+      summary: ''
+  field_homeaway:
+    -
+      value: away
+  field_opponent:
+    -
+      value: 'Hillcrest United'
+  field_place:
+    -
+      value: 'Hillcrest Park, pitch 2'
+  field_team:
+    -
+      entity: f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac
+  field_when:
+    -
+      value: '2027-01-23T11:00:00'

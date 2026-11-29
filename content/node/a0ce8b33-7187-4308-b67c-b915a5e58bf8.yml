@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a0ce8b33-7187-4308-b67c-b915a5e58bf8
+  bundle: clubbooking
+  default_langcode: en
+  depends:
+    e639e8d8-8506-42ab-aec7-d130a48f3dd8: node
+    332d67c3-3c81-466c-aeb4-ddce1e31b52b: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Leo Carter: Lions training on 12 January'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /leo-carter-lions-training-12-january-0
+      langcode: en
+  field_bookingstatus:
+    -
+      value: booked
+  field_member:
+    -
+      entity: e639e8d8-8506-42ab-aec7-d130a48f3dd8
+  field_training:
+    -
+      entity: 332d67c3-3c81-466c-aeb4-ddce1e31b52b

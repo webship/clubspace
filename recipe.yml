@@ -1,0 +1,211 @@
+name: 'Club Space'
+description: 'A private home on the web for a sports or hobby club: its teams and members, training sessions, fixtures and results, kit and fees, and a club coach avatar that tells families when the next match is, books a training slot and records a result.'
+type: Site
+recipes:
+  - drupal_cms_site_template_base
+  # Drupal CMS's AI: AI agents, the AI dashboard, alt text, and the choice
+  # of amazee.ai, OpenAI or Anthropic as the provider.
+  - drupal_cms_ai
+  # Webpage: the Webpage content type for the space's public and simple
+  # pages, built with Display Builder, and a contact form.
+  - modules/contrib/webpage/recipes/default
+# Every module whose configuration an action below changes is listed: recipe
+# validation does not count modules that come in as dependencies.
+install:
+  - block
+  - datetime
+  - node
+  - options
+  - system
+  - taxonomy
+  - text
+  - user
+  - views
+  - avatar
+  - ai
+  - ai_assistant_api
+  - ai_chatbot
+  - ai_avatar
+  - avatar_space
+  # The voice of the guide: ElevenLabs, a text to speech provider of Drupal AI.
+  - key
+  - elevenlabs
+  # The dashboards, built with Display Builder.
+  - display_builder
+  - webdashboard
+  - toolbar
+  # The consent manager: the guide's chat is set to load without asking.
+  - klaro
+config:
+  strict: false
+  import:
+    # Optional config of modules a recipe installs is not created: the
+    # Display Builder profile the dashboards are built with.
+    display_builder:
+      - display_builder.profile.default
+  actions:
+    # The administration theme, Gin, is the theme of the whole space: the
+    # club's pages and the forms coaches use look the same.
+    system.theme:
+      simpleConfigUpdate:
+        default: gin
+    # The Club Space colors, and the toolbar at the top: the left of the
+    # page is the coach's chat.
+    gin.settings:
+      simpleConfigUpdate:
+        classic_toolbar: horizontal
+        preset_accent_color: custom
+        accent_color: '#9f1239'
+        preset_focus_color: custom
+        focus_color: '#881337'
+    avatar_space.settings:
+      simpleConfigUpdate:
+        top_toolbar: true
+        # Members are private, the children among them first of all: the club
+        # manager and the coaches ("View private people"), the member themselves
+        # and, for a child, the parents whose accounts the profile lists see a
+        # member's profile. Bookings are private the same way: the person who
+        # booked sees their own.
+        private_people:
+          - clubmember
+          - clubbooking
+    system.site:
+      simpleConfigUpdate:
+        # The front page is the dashboard of the person who is logged in.
+        page.front: /admin/webdashboard
+        # The club's pages are private: people who are not signed in are
+        # asked to sign in.
+        page.403: /user/login
+    # Drupal CMS puts every new content type under the editorial workflow,
+    # where it starts as a draft. A club's teams, training sessions and fixtures
+    # are published as they are saved: the site starts with Page alone in
+    # the workflow. Club Space is a site template, for a new site.
+    workflows.workflow.basic_editorial:
+      setProperties:
+        type_settings.entity_types.node:
+          - page
+    # Drupal CMS's content editors have a dashboard too. Administrators see
+    # every dashboard, theirs first.
+    ?user.role.content_editor:
+      grantPermissions:
+        - 'can view clubeditor webdashboard'
+    # The ElevenLabs key is the Key module's "elevenlabs" key, read from the
+    # ELEVENLABS_API_KEY environment variable: no key is kept in configuration.
+    elevenlabs.settings:
+      simpleConfigUpdate:
+        api_key: elevenlabs
+    # The guide is how the space works: its chat loads without asking.
+    klaro.klaro_app.deepchat:
+      setProperties:
+        default: true
+        required: true
+    # Everyone logs in to use the space, its avatar and its AI: after
+    # logging in, people land on the dashboard of their role.
+    webdashboard.settings:
+      simpleConfigUpdate:
+        redirect_after_login: true
+    user.role.anonymous:
+      setProperties:
+        permissions:
+          - 'use klaro'
+    user.role.clubmanager:
+      createIfNotExists:
+        id: clubmanager
+        label: 'Club manager'
+      grantPermissions:
+        # Pages of the space, built with Display Builder (Webpage).
+        - 'create webpage content'
+        - 'edit any webpage content'
+        - 'delete any webpage content'
+        # Its dashboard, where its people land after they log in.
+        - 'can view clubmanager webdashboard'
+        - 'access content'
+        - 'access content overview'
+        - 'access toolbar'
+        - 'view private people'
+        - 'talk to avatars'
+        - 'use avatar cameras'
+        - 'access deepchat api'
+        - 'manage avatar memories'
+        - 'create clubteam content'
+        - 'edit any clubteam content'
+        - 'delete any clubteam content'
+        - 'create clubmember content'
+        - 'edit any clubmember content'
+        - 'delete any clubmember content'
+        - 'create clubtraining content'
+        - 'edit any clubtraining content'
+        - 'delete any clubtraining content'
+        - 'create clubfixture content'
+        - 'edit any clubfixture content'
+        - 'delete any clubfixture content'
+        - 'create clubbooking content'
+        - 'edit any clubbooking content'
+        - 'delete any clubbooking content'
+        - 'create clubitem content'
+        - 'edit any clubitem content'
+        - 'delete any clubitem content'
+        - 'create clubnotice content'
+        - 'edit any clubnotice content'
+        - 'delete any clubnotice content'
+        - 'access taxonomy overview'
+        - 'create terms in clubsport'
+        - 'edit terms in clubsport'
+        - 'delete terms in clubsport'
+    user.role.coach:
+      createIfNotExists:
+        id: coach
+        label: Coach
+      grantPermissions:
+        # Its dashboard, where its people land after they log in.
+        - 'can view clubcoach webdashboard'
+        - 'access content'
+        - 'access content overview'
+        - 'access toolbar'
+        - 'view private people'
+        - 'talk to avatars'
+        - 'use avatar cameras'
+        - 'access deepchat api'
+        - 'manage avatar memories'
+        - 'create clubtraining content'
+        - 'edit any clubtraining content'
+        - 'delete any clubtraining content'
+        - 'create clubfixture content'
+        - 'edit any clubfixture content'
+        - 'delete any clubfixture content'
+        - 'create clubnotice content'
+        - 'edit any clubnotice content'
+        - 'delete any clubnotice content'
+        - 'create clubbooking content'
+        - 'edit any clubbooking content'
+        - 'create clubmember content'
+        - 'edit any clubmember content'
+        - 'edit any clubteam content'
+    user.role.clubmember:
+      createIfNotExists:
+        id: clubmember
+        label: 'Club member'
+      grantPermissions:
+        # Its dashboard, where its people land after they log in.
+        - 'can view clubmember webdashboard'
+        - 'access content'
+        - 'talk to avatars'
+        - 'use avatar cameras'
+        - 'access deepchat api'
+        - 'create clubbooking content'
+        - 'edit own clubbooking content'
+        - 'delete own clubbooking content'
+    user.role.clubparent:
+      createIfNotExists:
+        id: clubparent
+        label: 'Club parent'
+      grantPermissions:
+        # Its dashboard, where its people land after they log in.
+        - 'can view clubparent webdashboard'
+        - 'access content'
+        - 'talk to avatars'
+        - 'use avatar cameras'
+        - 'access deepchat api'
+        - 'create clubbooking content'
+        - 'edit own clubbooking content'
+        - 'delete own clubbooking content'

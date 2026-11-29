@@ -1,0 +1,51 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8a4416df-7f42-4904-843b-df55382098ee
+  bundle: clubitem
+  default_langcode: en
+  depends:
+    f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac: node
+    9b67df90-9b2f-49f2-8dcd-03eb3e2c141b: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Away shirt'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /away-shirt-0
+      langcode: en
+  body:
+    -
+      value: '<p>White, with the club badge. Sizes for ages 7 to 14.</p>'
+      format: content_format
+      summary: ''
+  field_itemkind:
+    -
+      value: kit
+  field_price:
+    -
+      value: '18.00'
+  field_teams:
+    -
+      entity: f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac
+    -
+      entity: 9b67df90-9b2f-49f2-8dcd-03eb3e2c141b

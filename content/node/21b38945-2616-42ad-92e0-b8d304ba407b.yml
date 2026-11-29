@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 21b38945-2616-42ad-92e0-b8d304ba407b
+  bundle: clubbooking
+  default_langcode: en
+  depends:
+    988a92f9-295c-4c78-886f-aea9aad17c50: node
+    c5c02578-b2b8-4f3d-9b80-db94ad5391be: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Zoe Lindqvist: Chess Circle on 14 January'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /zoe-lindqvist-chess-circle-14-january-0
+      langcode: en
+  field_bookingstatus:
+    -
+      value: booked
+  field_member:
+    -
+      entity: 988a92f9-295c-4c78-886f-aea9aad17c50
+  field_training:
+    -
+      entity: c5c02578-b2b8-4f3d-9b80-db94ad5391be

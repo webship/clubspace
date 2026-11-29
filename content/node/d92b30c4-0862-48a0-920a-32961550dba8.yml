@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d92b30c4-0862-48a0-920a-32961550dba8
+  bundle: clubitem
+  default_langcode: en
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Season fee, spring'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /season-fee-spring-0
+      langcode: en
+  body:
+    -
+      value: '<p>Covers pitch hire, referees and insurance from January to June. Ask the club manager about paying in parts.</p>'
+      format: content_format
+      summary: ''
+  field_duedate:
+    -
+      value: '2027-02-01'
+  field_itemkind:
+    -
+      value: fee
+  field_price:
+    -
+      value: '60.00'

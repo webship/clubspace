@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_itemkind
+    - node.type.clubitem
+  module:
+    - options
+id: node.clubitem.field_itemkind
+field_name: field_itemkind
+entity_type: node
+bundle: clubitem
+label: Kind
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

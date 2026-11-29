@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Kit or fee'
+type: clubitem
+description: 'Something members need or pay: a shirt, the season fee, a trip.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

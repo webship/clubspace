@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: 511f662a-920d-445b-817f-b34b8128061d
+  bundle: clubsport
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: Chess
+  weight:
+    -
+      value: 6
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: en
+      alias: null

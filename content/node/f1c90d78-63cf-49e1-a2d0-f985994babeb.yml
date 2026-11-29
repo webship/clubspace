@@ -1,0 +1,51 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f1c90d78-63cf-49e1-a2d0-f985994babeb
+  bundle: clubitem
+  default_langcode: en
+  depends:
+    9b67df90-9b2f-49f2-8dcd-03eb3e2c141b: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Spring tournament trip'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /spring-tournament-trip-0
+      langcode: en
+  body:
+    -
+      value: '<p>The coach to the regional tournament on 20 March, and lunch.</p>'
+      format: content_format
+      summary: ''
+  field_duedate:
+    -
+      value: '2027-03-01'
+  field_itemkind:
+    -
+      value: other
+  field_price:
+    -
+      value: '25.00'
+  field_teams:
+    -
+      entity: 9b67df90-9b2f-49f2-8dcd-03eb3e2c141b

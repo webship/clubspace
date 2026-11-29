@@ -1,0 +1,8 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Sports and activities'
+vid: clubsport
+description: 'What the club plays and does.'
+weight: 0
+new_revision: false

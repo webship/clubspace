@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_memberkind
+    - node.type.clubmember
+  module:
+    - options
+id: node.clubmember.field_memberkind
+field_name: field_memberkind
+entity_type: node
+bundle: clubmember
+label: 'In the club as'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

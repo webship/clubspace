@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 988a92f9-295c-4c78-886f-aea9aad17c50
+  bundle: clubmember
+  default_langcode: en
+  depends:
+    9b67df90-9b2f-49f2-8dcd-03eb3e2c141b: node
+    21cee627-95bf-4bd5-bb47-690d40a8e317: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Zoe Lindqvist'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /zoe-lindqvist-0
+      langcode: en
+  field_about:
+    -
+      value: '<p>Defender and team captain. Also plays in the Chess Circle.</p>'
+      format: content_format
+  field_birthdate:
+    -
+      value: '2014-11-09'
+  field_memberkind:
+    -
+      value: player
+  field_teams:
+    -
+      entity: 9b67df90-9b2f-49f2-8dcd-03eb3e2c141b
+    -
+      entity: 21cee627-95bf-4bd5-bb47-690d40a8e317

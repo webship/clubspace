@@ -1,0 +1,49 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.clubteam.field_about
+    - field.field.node.clubteam.field_agegroup
+    - field.field.node.clubteam.field_coaches
+    - field.field.node.clubteam.field_sport
+    - node.type.clubteam
+  module:
+    - options
+    - user
+id: node.clubteam.teaser
+targetEntityType: node
+bundle: clubteam
+mode: teaser
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  field_agegroup:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_coaches:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_sport:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_about: true
+  links: true

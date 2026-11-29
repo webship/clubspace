@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: Fixture
+type: clubfixture
+description: 'A match or a competition of a team, with its time and place, and its result once it is played.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

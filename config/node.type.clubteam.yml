@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: Team
+type: clubteam
+description: 'A team or group of the club, with its coaches and what it works on this season.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

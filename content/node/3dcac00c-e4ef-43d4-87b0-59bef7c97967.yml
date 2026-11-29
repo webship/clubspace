@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3dcac00c-e4ef-43d4-87b0-59bef7c97967
+  bundle: clubfixture
+  default_langcode: en
+  depends:
+    9b67df90-9b2f-49f2-8dcd-03eb3e2c141b: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Tigers v Oakfield Juniors'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /tigers-v-oakfield-juniors-0
+      langcode: en
+  body:
+    -
+      value: '<p>Meet at 13:15. Red home kit.</p>'
+      format: content_format
+      summary: ''
+  field_homeaway:
+    -
+      value: home
+  field_opponent:
+    -
+      value: 'Oakfield Juniors'
+  field_place:
+    -
+      value: 'Main pitch'
+  field_team:
+    -
+      entity: 9b67df90-9b2f-49f2-8dcd-03eb3e2c141b
+  field_when:
+    -
+      value: '2027-01-17T14:00:00'

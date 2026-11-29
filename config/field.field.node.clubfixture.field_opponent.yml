@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_opponent
+    - node.type.clubfixture
+id: node.clubfixture.field_opponent
+field_name: field_opponent
+entity_type: node
+bundle: clubfixture
+label: Against
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

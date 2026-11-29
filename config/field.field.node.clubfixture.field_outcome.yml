@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_outcome
+    - node.type.clubfixture
+  module:
+    - options
+id: node.clubfixture.field_outcome
+field_name: field_outcome
+entity_type: node
+bundle: clubfixture
+label: Outcome
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

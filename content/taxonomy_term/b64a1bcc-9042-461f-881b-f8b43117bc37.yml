@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: b64a1bcc-9042-461f-881b-f8b43117bc37
+  bundle: clubsport
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: Basketball
+  weight:
+    -
+      value: 1
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: en
+      alias: null

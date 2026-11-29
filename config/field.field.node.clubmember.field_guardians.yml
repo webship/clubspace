@@ -1,0 +1,26 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_guardians
+    - node.type.clubmember
+id: node.clubmember.field_guardians
+field_name: field_guardians
+entity_type: node
+bundle: clubmember
+label: 'Parents or guardians'
+description: 'For a child: the members who are their parents or guardians.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      clubmember: clubmember
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

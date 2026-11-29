@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_result
+    - node.type.clubfixture
+id: node.clubfixture.field_result
+field_name: field_result
+entity_type: node
+bundle: clubfixture
+label: Result
+description: 'The score, once it is played: 3-1.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

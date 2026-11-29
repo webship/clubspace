@@ -1,0 +1,48 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d5e13932-27ad-4929-b225-a823d43f7eed
+  bundle: clubtraining
+  default_langcode: en
+  depends:
+    9b67df90-9b2f-49f2-8dcd-03eb3e2c141b: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Tigers training: fitness'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /tigers-training-fitness-0
+      langcode: en
+  body:
+    -
+      value: '<p>Indoor session: bring indoor shoes.</p>'
+      format: content_format
+      summary: ''
+  field_place:
+    -
+      value: 'Sports hall'
+  field_team:
+    -
+      entity: 9b67df90-9b2f-49f2-8dcd-03eb3e2c141b
+  field_when:
+    -
+      value: '2027-01-20T17:30:00'

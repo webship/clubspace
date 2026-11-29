@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_agegroup
+    - node.type.clubteam
+  module:
+    - options
+id: node.clubteam.field_agegroup
+field_name: field_agegroup
+entity_type: node
+bundle: clubteam
+label: 'Age group'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

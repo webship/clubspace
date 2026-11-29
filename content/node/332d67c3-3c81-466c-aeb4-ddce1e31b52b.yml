@@ -1,0 +1,48 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 332d67c3-3c81-466c-aeb4-ddce1e31b52b
+  bundle: clubtraining
+  default_langcode: en
+  depends:
+    f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Lions training: passing and first touch'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /lions-training-passing-and-first-touch-0
+      langcode: en
+  body:
+    -
+      value: '<p>Bring boots, shin pads and a water bottle. We play small games to finish.</p>'
+      format: content_format
+      summary: ''
+  field_place:
+    -
+      value: 'Main pitch'
+  field_team:
+    -
+      entity: f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac
+  field_when:
+    -
+      value: '2027-01-12T17:00:00'

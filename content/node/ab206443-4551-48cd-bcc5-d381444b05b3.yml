@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ab206443-4551-48cd-bcc5-d381444b05b3
+  bundle: clubmember
+  default_langcode: en
+  depends:
+    21cee627-95bf-4bd5-bb47-690d40a8e317: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Chris Oduya'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /chris-oduya-0
+      langcode: en
+  field_about:
+    -
+      value: "<p>Plays in the Chess Circle and keeps the club's kit room.</p>"
+      format: content_format
+  field_memberkind:
+    -
+      value: volunteer
+  field_teams:
+    -
+      entity: 21cee627-95bf-4bd5-bb47-690d40a8e317

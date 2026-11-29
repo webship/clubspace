@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_bookingstatus
+    - node.type.clubbooking
+  module:
+    - options
+id: node.clubbooking.field_bookingstatus
+field_name: field_bookingstatus
+entity_type: node
+bundle: clubbooking
+label: Status
+description: ''
+required: true
+translatable: true
+default_value:
+  -
+    value: booked
+default_value_callback: ''
+settings: {  }
+field_type: list_string

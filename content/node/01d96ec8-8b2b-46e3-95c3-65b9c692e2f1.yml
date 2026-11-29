@@ -1,0 +1,48 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 01d96ec8-8b2b-46e3-95c3-65b9c692e2f1
+  bundle: clubtraining
+  default_langcode: en
+  depends:
+    9b67df90-9b2f-49f2-8dcd-03eb3e2c141b: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Tigers training: set pieces'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /tigers-training-set-pieces-0
+      langcode: en
+  body:
+    -
+      value: '<p>Corners and free kicks. Bring both kits for a practice match.</p>'
+      format: content_format
+      summary: ''
+  field_place:
+    -
+      value: 'Main pitch'
+  field_team:
+    -
+      entity: 9b67df90-9b2f-49f2-8dcd-03eb3e2c141b
+  field_when:
+    -
+      value: '2027-01-13T17:30:00'

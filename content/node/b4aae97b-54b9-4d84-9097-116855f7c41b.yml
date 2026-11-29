@@ -1,0 +1,37 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b4aae97b-54b9-4d84-9097-116855f7c41b
+  bundle: clubnotice
+  default_langcode: en
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Welcome to the new season'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /welcome-new-season-0
+      langcode: en
+  body:
+    -
+      value: "<p>Training starts again in the week of 11 January. Check your team's sessions, and book your place with the Club coach.</p>"
+      format: content_format
+      summary: ''

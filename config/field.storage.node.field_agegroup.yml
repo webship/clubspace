@@ -1,0 +1,41 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_agegroup
+field_name: field_agegroup
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: u9
+      label: 'Under 9'
+    -
+      value: u11
+      label: 'Under 11'
+    -
+      value: u13
+      label: 'Under 13'
+    -
+      value: u15
+      label: 'Under 15'
+    -
+      value: u18
+      label: 'Under 18'
+    -
+      value: adults
+      label: Adults
+    -
+      value: mixed
+      label: 'All ages'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

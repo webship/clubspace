@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_homeaway
+    - node.type.clubfixture
+  module:
+    - options
+id: node.clubfixture.field_homeaway
+field_name: field_homeaway
+entity_type: node
+bundle: clubfixture
+label: 'Home or away'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

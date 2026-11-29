@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sport
+    - node.type.clubteam
+    - taxonomy.vocabulary.clubsport
+id: node.clubteam.field_sport
+field_name: field_sport
+entity_type: node
+bundle: clubteam
+label: 'Sport or activity'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      clubsport: clubsport
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference
