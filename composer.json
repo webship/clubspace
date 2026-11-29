@@ -1,0 +1,14 @@
+{
+    "name": "drupal/clubspace",
+    "description": "A private home on the web for a sports or hobby club, with a club coach avatar that knows the fixtures, the training and the teams. A Drupal CMS site template.",
+    "type": "drupal-recipe",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://www.drupal.org/project/clubspace",
+    "support": {
+        "issues": "https://www.drupal.org/project/issues/clubspace",
+        "source": "https://git.drupalcode.org/project/clubspace"
+    },
+    "require": {
+        "drupal/core": "^11.4 || ^12"
+    }
+}
