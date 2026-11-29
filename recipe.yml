@@ -58,14 +58,14 @@ config:
     avatar_space.settings:
       simpleConfigUpdate:
         top_toolbar: true
-        # Members are private, the children among them first of all: the club
-        # manager and the coaches ("View private people"), the member themselves
-        # and, for a child, the parents whose accounts the profile lists see a
-        # member's profile. Bookings are private the same way: the person who
-        # booked sees their own.
-        private_people:
-          - clubmember
-          - clubbooking
+      # Members are private, the children among them first of all: the club
+      # manager and the coaches ("View private people"), the member themselves
+      # and, for a child, the parents whose accounts the profile lists see a
+      # member's profile. Bookings are private the same way: the person who
+      # booked sees their own.
+      addPrivatePeople:
+        - clubmember
+        - clubbooking
     system.site:
       simpleConfigUpdate:
         # The front page is the dashboard of the person who is logged in.

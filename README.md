@@ -70,7 +70,7 @@ The Club coach is meant to do the club's small jobs by voice, with almost no key
 
 A person can be a parent or a member in several spaces. The role names of Club Space are its own (`clubmanager`, `coach`, `clubmember`, `clubparent`), and so are its content types, views and dashboards (`club…`), so it can be applied to a site that already has another space. The link between spaces, where a parent in Family Space sees their child's matches here, is planned in [Avatar Space](https://www.drupal.org/project/avatar_space) and is not part of this template yet.
 
-When a second space is applied to a site (`drush recipe`), the last one sets the colors and the list of private content types. Put the private content types of every space back in `avatar_space.settings` (`private_people`; for this space: `clubmember` and `clubbooking`), rebuild the content permissions, and choose which guide's chat block to show: until Avatar Space adds to that list itself, this step is needed to keep each space's people private.
+When a second space is applied to a site (`drush recipe`), the last one sets the colors, and each space adds its private content types to Avatar Space's list (`addPrivatePeople`), so the people of every space stay private. Rebuild the content permissions after it, and choose which guide's chat block to show.
 
 ## Install
 
