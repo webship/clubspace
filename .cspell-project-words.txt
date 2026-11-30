@@ -44,11 +44,15 @@ Lindqvist
 memberkind
 Natshah
 nodesource
+novak
 Oakfield
 Oduya
 Petrova
+rami
+saad
 swiftshader
 Tanaka
 webdashboard
 webship
 yarnrc
+yusuf

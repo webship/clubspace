@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: d2ca513c-1a12-555d-a0e7-3c679aa31474
+  default_langcode: en
+default:
+  name:
+    - value: leo.carter
+  mail:
+    - value: leo.carter@example.com
+  init:
+    - value: leo.carter@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clubmember

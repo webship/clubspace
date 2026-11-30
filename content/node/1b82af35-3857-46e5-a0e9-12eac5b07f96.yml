@@ -4,36 +4,30 @@ _meta:
   uuid: 1b82af35-3857-46e5-a0e9-12eac5b07f96
   bundle: clubmember
   default_langcode: en
+  depends:
+    08ae92f5-ded2-5a02-8b3d-f05abad292fb: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Kenji Tanaka'
+    - value: Kenji Tanaka
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /kenji-tanaka-0
+    - alias: /kenji-tanaka-0
       langcode: en
   field_about:
-    -
-      value: "<p>Mia's father. Drives to away matches when he can.</p>"
+    - value: <p>Mia's father. Drives to away matches when he can.</p>
       format: content_format
   field_memberkind:
-    -
-      value: parent
+    - value: parent
+  field_account:
+    - entity: 08ae92f5-ded2-5a02-8b3d-f05abad292fb

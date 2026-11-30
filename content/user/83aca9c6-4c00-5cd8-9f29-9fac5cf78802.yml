@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 83aca9c6-4c00-5cd8-9f29-9fac5cf78802
+  default_langcode: en
+default:
+  name:
+    - value: lina.novak
+  mail:
+    - value: lina.novak@example.com
+  init:
+    - value: lina.novak@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clubmember

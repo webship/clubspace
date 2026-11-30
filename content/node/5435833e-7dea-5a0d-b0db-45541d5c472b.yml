@@ -1,0 +1,32 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5435833e-7dea-5a0d-b0db-45541d5c472b
+  bundle: clubmember
+  default_langcode: en
+  depends:
+    0bc2af9e-bcb8-5ee8-aaa1-d0b997bf0e1a: node
+    e220755f-7068-5352-ac72-7fc014781a3f: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Noa Novak
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_memberkind:
+    - value: player
+  field_teams:
+    - entity: 0bc2af9e-bcb8-5ee8-aaa1-d0b997bf0e1a
+  field_birthdate:
+    - value: '2012-06-15'
+  field_account:
+    - entity: e220755f-7068-5352-ac72-7fc014781a3f

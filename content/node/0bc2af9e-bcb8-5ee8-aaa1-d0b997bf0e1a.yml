@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0bc2af9e-bcb8-5ee8-aaa1-d0b997bf0e1a
+  bundle: clubteam
+  default_langcode: en
+  depends:
+    f8e9bb1a-b28b-4c43-b494-4e6756257a16: taxonomy_term
+    a3d0d1fa-6186-5939-bfbc-c6ca70980b3e: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Under 15 Wolves
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_agegroup:
+    - value: u15
+  field_sport:
+    - entity: f8e9bb1a-b28b-4c43-b494-4e6756257a16
+  field_coaches:
+    - entity: a3d0d1fa-6186-5939-bfbc-c6ca70980b3e
+  field_about:
+    - value: <p>The Under 15 Wolves.</p>
+      format: content_format

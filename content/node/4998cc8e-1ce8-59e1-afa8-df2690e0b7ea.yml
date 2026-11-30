@@ -1,0 +1,32 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4998cc8e-1ce8-59e1-afa8-df2690e0b7ea
+  bundle: clubmember
+  default_langcode: en
+  depends:
+    c0d7c983-4359-5207-b8b0-67833d81a787: node
+    ee8f745e-48bb-54fe-9099-10b5a40a23cf: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Sara Brown
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_memberkind:
+    - value: player
+  field_teams:
+    - entity: c0d7c983-4359-5207-b8b0-67833d81a787
+  field_birthdate:
+    - value: '1995-04-15'
+  field_account:
+    - entity: ee8f745e-48bb-54fe-9099-10b5a40a23cf

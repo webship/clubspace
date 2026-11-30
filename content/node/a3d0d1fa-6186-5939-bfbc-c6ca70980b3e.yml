@@ -1,0 +1,30 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a3d0d1fa-6186-5939-bfbc-c6ca70980b3e
+  bundle: clubmember
+  default_langcode: en
+  depends:
+    0f989596-d6a1-5379-888e-90d07c26ccde: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Ella Novak
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_memberkind:
+    - value: coach
+  field_account:
+    - entity: 0f989596-d6a1-5379-888e-90d07c26ccde
+  field_about:
+    - value: <p>Coach.</p>
+      format: content_format

@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: c8331d0a-1dc5-5d2a-aeea-c0c641dc41b9
+  default_langcode: en
+default:
+  name:
+    - value: marco.silva
+  mail:
+    - value: marco.silva@example.com
+  init:
+    - value: marco.silva@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: coach

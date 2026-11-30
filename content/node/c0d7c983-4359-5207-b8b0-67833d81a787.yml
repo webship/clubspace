@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c0d7c983-4359-5207-b8b0-67833d81a787
+  bundle: clubteam
+  default_langcode: en
+  depends:
+    f8e9bb1a-b28b-4c43-b494-4e6756257a16: taxonomy_term
+    90494288-00e7-5285-8014-c8de004a3f73: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Adults Falcons
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_agegroup:
+    - value: adults
+  field_sport:
+    - entity: f8e9bb1a-b28b-4c43-b494-4e6756257a16
+  field_coaches:
+    - entity: 90494288-00e7-5285-8014-c8de004a3f73
+  field_about:
+    - value: <p>The Adults Falcons.</p>
+      format: content_format

@@ -6,39 +6,31 @@ _meta:
   default_langcode: en
   depends:
     21cee627-95bf-4bd5-bb47-690d40a8e317: node
+    c0d7f479-6413-5f73-b0f0-8e02a4bee5cb: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Chris Oduya'
+    - value: Chris Oduya
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /chris-oduya-0
+    - alias: /chris-oduya-0
       langcode: en
   field_about:
-    -
-      value: "<p>Plays in the Chess Circle and keeps the club's kit room.</p>"
+    - value: <p>Plays in the Chess Circle and keeps the club's kit room.</p>
       format: content_format
   field_memberkind:
-    -
-      value: volunteer
+    - value: volunteer
   field_teams:
-    -
-      entity: 21cee627-95bf-4bd5-bb47-690d40a8e317
+    - entity: 21cee627-95bf-4bd5-bb47-690d40a8e317
+  field_account:
+    - entity: c0d7f479-6413-5f73-b0f0-8e02a4bee5cb

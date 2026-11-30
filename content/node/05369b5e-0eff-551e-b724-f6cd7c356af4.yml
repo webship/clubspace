@@ -1,0 +1,30 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 05369b5e-0eff-551e-b724-f6cd7c356af4
+  bundle: clubmember
+  default_langcode: en
+  depends:
+    c8331d0a-1dc5-5d2a-aeea-c0c641dc41b9: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Marco Silva
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_memberkind:
+    - value: coach
+  field_account:
+    - entity: c8331d0a-1dc5-5d2a-aeea-c0c641dc41b9
+  field_about:
+    - value: <p>Coach.</p>
+      format: content_format

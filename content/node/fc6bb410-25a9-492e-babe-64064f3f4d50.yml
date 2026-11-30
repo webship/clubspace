@@ -4,36 +4,30 @@ _meta:
   uuid: fc6bb410-25a9-492e-babe-64064f3f4d50
   bundle: clubmember
   default_langcode: en
+  depends:
+    b183dff6-4558-5c49-b628-c4832f9b77b6: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Jordan Ellis'
+    - value: Jordan Ellis
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /jordan-ellis-0
+    - alias: /jordan-ellis-0
       langcode: en
   field_about:
-    -
-      value: '<p>The club manager. Ask about membership, fees and volunteering.</p>'
+    - value: <p>The club manager. Ask about membership, fees and volunteering.</p>
       format: content_format
   field_memberkind:
-    -
-      value: manager
+    - value: manager
+  field_account:
+    - entity: b183dff6-4558-5c49-b628-c4832f9b77b6

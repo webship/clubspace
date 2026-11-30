@@ -7,44 +7,34 @@ _meta:
   depends:
     9b67df90-9b2f-49f2-8dcd-03eb3e2c141b: node
     21cee627-95bf-4bd5-bb47-690d40a8e317: node
+    0cedb3f1-dddf-55d4-abbf-00fe07cbbac5: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Zoe Lindqvist'
+    - value: Zoe Lindqvist
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /zoe-lindqvist-0
+    - alias: /zoe-lindqvist-0
       langcode: en
   field_about:
-    -
-      value: '<p>Defender and team captain. Also plays in the Chess Circle.</p>'
+    - value: <p>Defender and team captain. Also plays in the Chess Circle.</p>
       format: content_format
   field_birthdate:
-    -
-      value: '2014-11-09'
+    - value: '2014-11-09'
   field_memberkind:
-    -
-      value: player
+    - value: player
   field_teams:
-    -
-      entity: 9b67df90-9b2f-49f2-8dcd-03eb3e2c141b
-    -
-      entity: 21cee627-95bf-4bd5-bb47-690d40a8e317
+    - entity: 9b67df90-9b2f-49f2-8dcd-03eb3e2c141b
+    - entity: 21cee627-95bf-4bd5-bb47-690d40a8e317
+  field_account:
+    - entity: 0cedb3f1-dddf-55d4-abbf-00fe07cbbac5

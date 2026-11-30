@@ -1,0 +1,32 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2f7615d7-464b-5203-b15f-926ed5064640
+  bundle: clubmember
+  default_langcode: en
+  depends:
+    c0d7c983-4359-5207-b8b0-67833d81a787: node
+    34e71131-383d-505f-84f9-5eb89bf95490: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Rita Brown
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_memberkind:
+    - value: player
+  field_teams:
+    - entity: c0d7c983-4359-5207-b8b0-67833d81a787
+  field_birthdate:
+    - value: '1995-08-15'
+  field_account:
+    - entity: 34e71131-383d-505f-84f9-5eb89bf95490

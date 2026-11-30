@@ -7,41 +7,32 @@ _meta:
   depends:
     f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac: node
     9b67df90-9b2f-49f2-8dcd-03eb3e2c141b: node
+    126849d4-fe87-5b61-9295-45112906d842: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Sam Rivera'
+    - value: Sam Rivera
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /sam-rivera-0
+    - alias: /sam-rivera-0
       langcode: en
   field_about:
-    -
-      value: '<p>Coaches the Under 11 Lions and the Under 13 Tigers. Holds a youth coaching badge and a first aid certificate.</p>'
+    - value: <p>Coaches the Under 11 Lions and the Under 13 Tigers. Holds a youth coaching badge and a first aid certificate.</p>
       format: content_format
   field_memberkind:
-    -
-      value: coach
+    - value: coach
   field_teams:
-    -
-      entity: f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac
-    -
-      entity: 9b67df90-9b2f-49f2-8dcd-03eb3e2c141b
+    - entity: f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac
+    - entity: 9b67df90-9b2f-49f2-8dcd-03eb3e2c141b
+  field_account:
+    - entity: 126849d4-fe87-5b61-9295-45112906d842

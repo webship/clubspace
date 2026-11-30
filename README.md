@@ -50,6 +50,18 @@ avatar and its AI: the chat is shown only to people who are logged in.
 
 The guide is how the space works, so its chat loads without asking: the template sets the consent for it in Klaro, the consent manager of Drupal CMS. If your rules ask for consent first, change the *Deepchat* service under *Configuration > Klaro*.
 
+## Demo content
+
+The template comes with a club to try it with: teams from the Under 9 Cubs to the Adults Falcons and a chess circle, coaches, players and parents, training sessions, fixtures, bookings, kit and fees, and notices. A child's profile lists a parent's account, so the parent sees it.
+
+Test users, with no password: log in as one with `drush uli NAME`, or set a
+password first. Delete them, or block them, before the site goes live.
+
+- Coaches: `ella.novak`, `marco.silva`, `nina.petrova`, `rami.saad`, `sam.rivera`
+- Parents: `hannah.carter`, `kenji.tanaka`
+- Members and players: `adam.haddad`, `chris.oduya`, `eli.silva`, `kai.haddad`, `leo.carter`, `lina.novak`, `mia.tanaka`, `noa.novak`, `omar.haddad`, `rita.brown`, `sara.brown`, `yusuf.silva`, `zoe.lindqvist`
+- Club manager: `jordan.ellis`
+
 ## Avatar Agent
 
 The Club coach is meant to do the club's small jobs by voice, with almost no keyboard or mouse: it listens for its name, keeps listening, and looks through the camera only when asked. Each action is a plain change of the club's content that the person may also make by hand, and it asks for a yes first. The action tools come with [AI Avatar](https://www.drupal.org/project/ai_avatar); this template brings the content types, the fields and the permissions they need.

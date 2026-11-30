@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 9342986c-c5cf-54d6-af58-efa67395ad86
+  default_langcode: en
+default:
+  name:
+    - value: rami.saad
+  mail:
+    - value: rami.saad@example.com
+  init:
+    - value: rami.saad@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: coach

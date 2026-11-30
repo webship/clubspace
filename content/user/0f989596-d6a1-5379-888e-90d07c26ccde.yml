@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 0f989596-d6a1-5379-888e-90d07c26ccde
+  default_langcode: en
+default:
+  name:
+    - value: ella.novak
+  mail:
+    - value: ella.novak@example.com
+  init:
+    - value: ella.novak@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: coach

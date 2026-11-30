@@ -1,0 +1,32 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1435ad00-090e-50ca-a0fc-a7e1e2c8b0e5
+  bundle: clubmember
+  default_langcode: en
+  depends:
+    a0e1e449-10f3-566c-84e2-ba7b5e6f821a: node
+    79f956e2-b44c-5245-a09b-5932cf2399d1: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Adam Haddad
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_memberkind:
+    - value: player
+  field_teams:
+    - entity: a0e1e449-10f3-566c-84e2-ba7b5e6f821a
+  field_birthdate:
+    - value: '2018-01-15'
+  field_account:
+    - entity: 79f956e2-b44c-5245-a09b-5932cf2399d1

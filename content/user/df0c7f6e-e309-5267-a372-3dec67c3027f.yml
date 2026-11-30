@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: df0c7f6e-e309-5267-a372-3dec67c3027f
+  default_langcode: en
+default:
+  name:
+    - value: hannah.carter
+  mail:
+    - value: hannah.carter@example.com
+  init:
+    - value: hannah.carter@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clubparent

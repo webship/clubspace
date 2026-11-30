@@ -1,0 +1,36 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 12d22303-f025-50ce-94f9-8843b5f164d4
+  bundle: clubfixture
+  default_langcode: en
+  depends:
+    0bc2af9e-bcb8-5ee8-aaa1-d0b997bf0e1a: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Wolves v Hillside
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Wolves v Hillside.</p>
+      format: content_format
+  field_team:
+    - entity: 0bc2af9e-bcb8-5ee8-aaa1-d0b997bf0e1a
+  field_opponent:
+    - value: Hillside
+  field_when:
+    - value: '2027-01-16T11:00:00'
+  field_homeaway:
+    - value: home
+  field_place:
+    - value: Club ground

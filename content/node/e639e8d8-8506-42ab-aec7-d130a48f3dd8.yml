@@ -7,45 +7,37 @@ _meta:
   depends:
     e484a284-543d-421c-8e1d-b5972bdf989c: node
     f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac: node
+    d2ca513c-1a12-555d-a0e7-3c679aa31474: user
+    df0c7f6e-e309-5267-a372-3dec67c3027f: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Leo Carter'
+    - value: Leo Carter
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /leo-carter-0
+    - alias: /leo-carter-0
       langcode: en
   field_about:
-    -
-      value: '<p>Plays in midfield. Loves passing drills. Brings an inhaler: his coach knows where it is kept.</p>'
+    - value: '<p>Plays in midfield. Loves passing drills. Brings an inhaler: his coach knows where it is kept.</p>'
       format: content_format
   field_birthdate:
-    -
-      value: '2016-04-18'
+    - value: '2016-04-18'
   field_guardians:
-    -
-      entity: e484a284-543d-421c-8e1d-b5972bdf989c
+    - entity: e484a284-543d-421c-8e1d-b5972bdf989c
   field_memberkind:
-    -
-      value: player
+    - value: player
   field_teams:
-    -
-      entity: f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac
+    - entity: f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac
+  field_account:
+    - entity: d2ca513c-1a12-555d-a0e7-3c679aa31474
+    - entity: df0c7f6e-e309-5267-a372-3dec67c3027f

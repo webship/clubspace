@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 34e71131-383d-505f-84f9-5eb89bf95490
+  default_langcode: en
+default:
+  name:
+    - value: rita.brown
+  mail:
+    - value: rita.brown@example.com
+  init:
+    - value: rita.brown@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clubmember

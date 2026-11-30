@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: a6d2014b-d764-5f45-a553-3573c72a3fbe
+  default_langcode: en
+default:
+  name:
+    - value: nina.petrova
+  mail:
+    - value: nina.petrova@example.com
+  init:
+    - value: nina.petrova@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: coach

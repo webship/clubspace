@@ -6,42 +6,33 @@ _meta:
   default_langcode: en
   depends:
     9b67df90-9b2f-49f2-8dcd-03eb3e2c141b: node
+    290b8195-0874-5231-a9cd-74a670044935: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Omar Haddad'
+    - value: Omar Haddad
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /omar-haddad-0
+    - alias: /omar-haddad-0
       langcode: en
   field_about:
-    -
-      value: '<p>Striker. Working on his left foot this season.</p>'
+    - value: <p>Striker. Working on his left foot this season.</p>
       format: content_format
   field_birthdate:
-    -
-      value: '2014-06-21'
+    - value: '2014-06-21'
   field_memberkind:
-    -
-      value: player
+    - value: player
   field_teams:
-    -
-      entity: 9b67df90-9b2f-49f2-8dcd-03eb3e2c141b
+    - entity: 9b67df90-9b2f-49f2-8dcd-03eb3e2c141b
+  field_account:
+    - entity: 290b8195-0874-5231-a9cd-74a670044935

@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 08ae92f5-ded2-5a02-8b3d-f05abad292fb
+  default_langcode: en
+default:
+  name:
+    - value: kenji.tanaka
+  mail:
+    - value: kenji.tanaka@example.com
+  init:
+    - value: kenji.tanaka@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clubparent

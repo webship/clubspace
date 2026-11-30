@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: ee8f745e-48bb-54fe-9099-10b5a40a23cf
+  default_langcode: en
+default:
+  name:
+    - value: sara.brown
+  mail:
+    - value: sara.brown@example.com
+  init:
+    - value: sara.brown@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clubmember

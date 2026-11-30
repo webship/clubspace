@@ -1,0 +1,32 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: cdf62807-1542-591e-8e96-075eee92f9b0
+  bundle: clubmember
+  default_langcode: en
+  depends:
+    a0e1e449-10f3-566c-84e2-ba7b5e6f821a: node
+    fdcd89a8-b6ec-5bcd-884d-15333277232d: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Kai Haddad
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_memberkind:
+    - value: player
+  field_teams:
+    - entity: a0e1e449-10f3-566c-84e2-ba7b5e6f821a
+  field_birthdate:
+    - value: '2018-05-15'
+  field_account:
+    - entity: fdcd89a8-b6ec-5bcd-884d-15333277232d

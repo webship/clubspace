@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 7bd95e35-180a-5134-bc2b-e2f08f77ae0b
+  default_langcode: en
+default:
+  name:
+    - value: mia.tanaka
+  mail:
+    - value: mia.tanaka@example.com
+  init:
+    - value: mia.tanaka@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clubmember

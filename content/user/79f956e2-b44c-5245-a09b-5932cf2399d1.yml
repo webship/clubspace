@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 79f956e2-b44c-5245-a09b-5932cf2399d1
+  default_langcode: en
+default:
+  name:
+    - value: adam.haddad
+  mail:
+    - value: adam.haddad@example.com
+  init:
+    - value: adam.haddad@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clubmember

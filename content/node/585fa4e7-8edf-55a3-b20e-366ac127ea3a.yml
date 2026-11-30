@@ -1,0 +1,32 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 585fa4e7-8edf-55a3-b20e-366ac127ea3a
+  bundle: clubtraining
+  default_langcode: en
+  depends:
+    b791060f-f13a-5983-b92c-ea6c923bb047: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: 'Eagles training: fitness'
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: '<p>Eagles training: fitness.</p>'
+      format: content_format
+  field_team:
+    - entity: b791060f-f13a-5983-b92c-ea6c923bb047
+  field_when:
+    - value: '2027-01-12T18:00:00'
+  field_place:
+    - value: Club ground

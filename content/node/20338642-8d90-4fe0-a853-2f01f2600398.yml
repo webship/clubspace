@@ -7,45 +7,37 @@ _meta:
   depends:
     1b82af35-3857-46e5-a0e9-12eac5b07f96: node
     f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac: node
+    7bd95e35-180a-5134-bc2b-e2f08f77ae0b: user
+    08ae92f5-ded2-5a02-8b3d-f05abad292fb: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Mia Tanaka'
+    - value: Mia Tanaka
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /mia-tanaka-0
+    - alias: /mia-tanaka-0
       langcode: en
   field_about:
-    -
-      value: '<p>Goalkeeper. Brave and loud on the pitch, quiet off it.</p>'
+    - value: <p>Goalkeeper. Brave and loud on the pitch, quiet off it.</p>
       format: content_format
   field_birthdate:
-    -
-      value: '2016-09-03'
+    - value: '2016-09-03'
   field_guardians:
-    -
-      entity: 1b82af35-3857-46e5-a0e9-12eac5b07f96
+    - entity: 1b82af35-3857-46e5-a0e9-12eac5b07f96
   field_memberkind:
-    -
-      value: player
+    - value: player
   field_teams:
-    -
-      entity: f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac
+    - entity: f2df6888-5aa0-4d0a-9d7c-a90d6fe9b7ac
+  field_account:
+    - entity: 7bd95e35-180a-5134-bc2b-e2f08f77ae0b
+    - entity: 08ae92f5-ded2-5a02-8b3d-f05abad292fb

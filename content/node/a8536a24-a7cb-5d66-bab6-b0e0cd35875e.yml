@@ -1,0 +1,32 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a8536a24-a7cb-5d66-bab6-b0e0cd35875e
+  bundle: clubmember
+  default_langcode: en
+  depends:
+    b791060f-f13a-5983-b92c-ea6c923bb047: node
+    509200e4-2d32-5ab4-8892-0095dad0a044: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Eli Silva
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_memberkind:
+    - value: player
+  field_teams:
+    - entity: b791060f-f13a-5983-b92c-ea6c923bb047
+  field_birthdate:
+    - value: '2009-07-15'
+  field_account:
+    - entity: 509200e4-2d32-5ab4-8892-0095dad0a044

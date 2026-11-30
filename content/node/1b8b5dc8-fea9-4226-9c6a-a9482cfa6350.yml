@@ -7,41 +7,32 @@ _meta:
   depends:
     9b67df90-9b2f-49f2-8dcd-03eb3e2c141b: node
     21cee627-95bf-4bd5-bb47-690d40a8e317: node
+    a6d2014b-d764-5f45-a553-3573c72a3fbe: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Nina Petrova'
+    - value: Nina Petrova
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /nina-petrova-0
+    - alias: /nina-petrova-0
       langcode: en
   field_about:
-    -
-      value: '<p>Coaches the Under 13 Tigers and runs the Chess Circle on Thursdays.</p>'
+    - value: <p>Coaches the Under 13 Tigers and runs the Chess Circle on Thursdays.</p>
       format: content_format
   field_memberkind:
-    -
-      value: coach
+    - value: coach
   field_teams:
-    -
-      entity: 9b67df90-9b2f-49f2-8dcd-03eb3e2c141b
-    -
-      entity: 21cee627-95bf-4bd5-bb47-690d40a8e317
+    - entity: 9b67df90-9b2f-49f2-8dcd-03eb3e2c141b
+    - entity: 21cee627-95bf-4bd5-bb47-690d40a8e317
+  field_account:
+    - entity: a6d2014b-d764-5f45-a553-3573c72a3fbe

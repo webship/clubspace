@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: bf493eec-197c-56a2-8add-f4f8b88f9893
+  default_langcode: en
+default:
+  name:
+    - value: yusuf.silva
+  mail:
+    - value: yusuf.silva@example.com
+  init:
+    - value: yusuf.silva@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clubmember

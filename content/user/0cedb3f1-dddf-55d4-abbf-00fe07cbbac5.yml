@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 0cedb3f1-dddf-55d4-abbf-00fe07cbbac5
+  default_langcode: en
+default:
+  name:
+    - value: zoe.lindqvist
+  mail:
+    - value: zoe.lindqvist@example.com
+  init:
+    - value: zoe.lindqvist@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clubmember

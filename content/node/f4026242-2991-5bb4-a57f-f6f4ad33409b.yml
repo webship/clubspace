@@ -1,0 +1,36 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f4026242-2991-5bb4-a57f-f6f4ad33409b
+  bundle: clubfixture
+  default_langcode: en
+  depends:
+    c0d7c983-4359-5207-b8b0-67833d81a787: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Falcons v Old Town
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Falcons v Old Town.</p>
+      format: content_format
+  field_team:
+    - entity: c0d7c983-4359-5207-b8b0-67833d81a787
+  field_opponent:
+    - value: Old Town
+  field_when:
+    - value: '2027-01-17T15:00:00'
+  field_homeaway:
+    - value: home
+  field_place:
+    - value: Club ground

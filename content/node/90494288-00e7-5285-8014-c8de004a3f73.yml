@@ -1,0 +1,30 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 90494288-00e7-5285-8014-c8de004a3f73
+  bundle: clubmember
+  default_langcode: en
+  depends:
+    9342986c-c5cf-54d6-af58-efa67395ad86: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Rami Saad
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_memberkind:
+    - value: coach
+  field_account:
+    - entity: 9342986c-c5cf-54d6-af58-efa67395ad86
+  field_about:
+    - value: <p>Coach.</p>
+      format: content_format

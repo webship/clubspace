@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: c0d7f479-6413-5f73-b0f0-8e02a4bee5cb
+  default_langcode: en
+default:
+  name:
+    - value: chris.oduya
+  mail:
+    - value: chris.oduya@example.com
+  init:
+    - value: chris.oduya@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: clubmember

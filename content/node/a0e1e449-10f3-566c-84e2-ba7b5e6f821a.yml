@@ -1,0 +1,33 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a0e1e449-10f3-566c-84e2-ba7b5e6f821a
+  bundle: clubteam
+  default_langcode: en
+  depends:
+    f8e9bb1a-b28b-4c43-b494-4e6756257a16: taxonomy_term
+    90494288-00e7-5285-8014-c8de004a3f73: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Under 9 Cubs
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_agegroup:
+    - value: u9
+  field_sport:
+    - entity: f8e9bb1a-b28b-4c43-b494-4e6756257a16
+  field_coaches:
+    - entity: 90494288-00e7-5285-8014-c8de004a3f73
+  field_about:
+    - value: <p>The Under 9 Cubs.</p>
+      format: content_format
