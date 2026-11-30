@@ -4,20 +4,35 @@ dependencies:
   config:
     - display_builder.profile.default
   module:
+    - avatar_space
     - ui_patterns
 id: clubmember
-admin_label: 'Club member'
-category: 'Club Space'
+admin_label: Club member
+category: Club Space
 frontend: false
 weight: -6
 profile: default
 sources:
-  -
-    node_id: clubmember_layout
+  - node_id: clubmember_space_cards
+    source_id: block
+    source:
+      plugin_id: webdashboard_item:space_cards
+      webdashboard_item:space_cards:
+        label: ''
+        label_display: '0'
+        links:
+          clubbooking: /club/bookings
+          clubfixture: /club
+          clubitem: /club/kit
+          clubnotice: /club/notices
+          clubteam: /club/teams
+          clubtraining: /club/training
+          clubmember: /club/members
+  - node_id: clubmember_layout
     source_id: component
     source:
       component:
-        component_id: 'webdashboard:dashboard_two_one'
+        component_id: webdashboard:dashboard_two_one
         props:
           reverse:
             source_id: checkbox
@@ -26,60 +41,54 @@ sources:
         slots:
           one:
             sources:
-              -
-                node_id: clubmember_welcome
+              - node_id: clubmember_welcome
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:welcome'
-                  'webdashboard_item:welcome':
+                  plugin_id: webdashboard_item:welcome
+                  webdashboard_item:welcome:
                     label: ''
                     label_display: '0'
           two:
             sources:
-              -
-                node_id: clubmember_clubitems_embed_1
+              - node_id: clubmember_clubitems_embed_1
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:view_embed'
-                  'webdashboard_item:view_embed':
-                    label: 'Kit and fees'
+                  plugin_id: webdashboard_item:view_embed
+                  webdashboard_item:view_embed:
+                    label: Kit and fees
                     label_display: visible
-                    view: 'clubitems:embed_1'
+                    view: clubitems:embed_1
           three:
             sources:
-              -
-                node_id: clubmember_clubfixtures_embed_mine
+              - node_id: clubmember_clubfixtures_embed_mine
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:view_embed'
-                  'webdashboard_item:view_embed':
-                    label: 'My fixtures'
+                  plugin_id: webdashboard_item:view_embed
+                  webdashboard_item:view_embed:
+                    label: My fixtures
                     label_display: visible
-                    view: 'clubfixtures:embed_mine'
-              -
-                node_id: clubmember_clubtraining_embed_mine
+                    view: clubfixtures:embed_mine
+              - node_id: clubmember_clubtraining_embed_mine
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:view_embed'
-                  'webdashboard_item:view_embed':
-                    label: 'My training'
+                  plugin_id: webdashboard_item:view_embed
+                  webdashboard_item:view_embed:
+                    label: My training
                     label_display: visible
-                    view: 'clubtraining:embed_mine'
-              -
-                node_id: clubmember_clubbookings_embed_1
+                    view: clubtraining:embed_mine
+              - node_id: clubmember_clubbookings_embed_1
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:view_embed'
-                  'webdashboard_item:view_embed':
-                    label: 'My bookings'
+                  plugin_id: webdashboard_item:view_embed
+                  webdashboard_item:view_embed:
+                    label: My bookings
                     label_display: visible
-                    view: 'clubbookings:embed_1'
-              -
-                node_id: clubmember_clubnotices_embed_1
+                    view: clubbookings:embed_1
+              - node_id: clubmember_clubnotices_embed_1
                 source_id: block
                 source:
-                  plugin_id: 'webdashboard_item:view_embed'
-                  'webdashboard_item:view_embed':
+                  plugin_id: webdashboard_item:view_embed
+                  webdashboard_item:view_embed:
                     label: Notices
                     label_display: visible
-                    view: 'clubnotices:embed_1'
+                    view: clubnotices:embed_1
