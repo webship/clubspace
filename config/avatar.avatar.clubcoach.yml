@@ -13,6 +13,109 @@ dependencies:
     - ai_avatar
 third_party_settings:
   ai_avatar:
+    actions:
+      -
+        id: book_training
+        label: 'Book a training slot'
+        operation: create
+        bundle: clubbooking
+        roles:
+          - clubparent
+          - clubmember
+        fields:
+          - field_training
+          - field_member
+          - field_bookingstatus
+        user_field: ''
+      -
+        id: cancel_booking
+        label: 'Cancel my booking'
+        operation: update
+        bundle: clubbooking
+        roles:
+          - clubparent
+          - clubmember
+        fields:
+          - field_bookingstatus
+        user_field: ''
+      -
+        id: plan_training
+        label: 'Plan a training session'
+        operation: create
+        bundle: clubtraining
+        roles:
+          - coach
+          - clubmanager
+        fields:
+          - body
+          - field_team
+          - field_when
+          - field_place
+        user_field: ''
+      -
+        id: record_result
+        label: 'Record a result'
+        operation: update
+        bundle: clubfixture
+        roles:
+          - coach
+          - clubmanager
+        fields:
+          - field_result
+          - field_outcome
+        user_field: ''
+      -
+        id: team_notice
+        label: 'Send a team notice'
+        operation: create
+        bundle: clubnotice
+        roles:
+          - coach
+          - clubmanager
+        fields:
+          - body
+          - field_teams
+        user_field: ''
+      -
+        id: mark_attended
+        label: 'Mark who came'
+        operation: update
+        bundle: clubbooking
+        roles:
+          - coach
+          - clubmanager
+        fields:
+          - field_bookingstatus
+        user_field: ''
+      -
+        id: add_player
+        label: 'Add a player'
+        operation: create
+        bundle: clubmember
+        roles:
+          - coach
+          - clubmanager
+        fields:
+          - field_memberkind
+          - field_teams
+          - field_birthdate
+          - field_about
+        user_field: ''
+      -
+        id: add_fixture
+        label: 'Add a fixture'
+        operation: create
+        bundle: clubfixture
+        roles:
+          - clubmanager
+        fields:
+          - body
+          - field_team
+          - field_opponent
+          - field_when
+          - field_place
+          - field_homeaway
+        user_field: ''
     speech:
       provider_model: elevenlabs__eleven_multilingual_v2
       voice: 'Rajab Natshah - Tech Explainer :: flyp4UeUiVSc0DghIDli'
